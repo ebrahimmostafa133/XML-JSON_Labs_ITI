@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<library id="LIB001" location="Downtown">
+
+    <description>
+        <![CDATA[
+        This library specializes in computer science, software engineering,
+        and information technology books.
+        ]]>
+    </description>
+
+    <librarian employeeId="EMP1001">
+        <name>Ebrahim Benzema</name>
+        <email>ebenzema@library.org</email>
+    </librarian>
+
+    <books>
+
+        <book isbn="978-0134686097">
+            <title>Effective Java</title>
+            <author>Joshua Bloch</author>
+
+            <preface>
+                <![CDATA[
+                This book provides best practices for the Java platform.
+                ]]>
+            </preface>
+
+            <parts>
+
+                <part number="1">
+                    <title>Creating and Destroying Objects</title>
+
+                    <chapters>
+
+                        <chapter number="1">
+                            <title>Consider Static Factory Methods</title>
+
+                            <summary>
+                                <![CDATA[
+                                Explains why static factory methods can be preferable
+                                to constructors.
+                                ]]>
+                            </summary>
+
+                            <sections>
+
+                                <section id="1.1">
+                                    <paragraph>
+                                        <![CDATA[
+                                        Static factory methods have names, unlike constructors.
+                                        ]]>
+                                    </paragraph>
+                                </section>
+
+                                <section id="1.2">
+                                    <paragraph>
+                                        <![CDATA[
+                                        They can return an object of any subtype.
+                                        ]]>
+                                    </paragraph>
+                                </section>
+
+                            </sections>
+                        </chapter>
+
+                        <chapter number="2">
+                            <title>Consider a Builder When Faced with Many Constructors</title>
+                            <summary>
+                                <![CDATA[
+                                The Builder pattern helps create complex objects.
+                                ]]>
+                            </summary>
+                            <sections />
+                        </chapter>
+
+                    </chapters>
+                </part>
+
+            </parts>
+        </book>
+
+        <book isbn="978-0596009205">
+            <title>Head First Java</title>
+            <author>Kathy Sierra</author>
+            <preface /> 
+            <parts />
+        </book>
+
+        <book isbn="978-1617294945">
+            <title>Java Concurrency in Practice</title>
+            <author>Brian Goetz</author>
+            <preface />
+            <parts />
+        </book>
+
+        <book isbn="978-1492056270">
+            <title>Learning Java</title>
+            <author>Marc Loy</author>
+            <preface />
+            <parts />
+        </book>
+
+    </books>
+
+</library>
